@@ -38,5 +38,6 @@ window.LEARN_INDEX = [
   { date: "2026-12-01", weekday: "周二", theme: "挂历只剩一张，风一吹它就响", modules: 4 },
   { date: "2026-12-02", weekday: "周三", theme: "水缸结了冰，得先敲开一层", modules: 4 },
   { date: "2026-12-03", weekday: "周四", theme: "水烧开了，窗上就起雾", modules: 4 },
-  { date: "2026-12-04", weekday: "周五", theme: "雾散了，太阳只照到墙根", modules: 4 }
+  { date: "2026-12-04", weekday: "周五", theme: "雾散了，太阳只照到墙根", modules: 4 },
+  { date: "2026-12-05", weekday: "周六", theme: "趁着日头，把被子抱出去", modules: 4 }
 ];
