@@ -42,5 +42,6 @@ window.LEARN_INDEX = [
   { date: "2026-12-05", weekday: "周六", theme: "趁着日头，把被子抱出去", modules: 4 },
   { date: "2026-12-06", weekday: "周日", theme: "日头偏西，把晒过的东西收回来", modules: 4 },
   { date: "2026-12-09", weekday: "周三", theme: "盐搓下去，冬天就有了后味", modules: 4 },
-  { date: "2026-12-10", weekday: "周四", theme: "手背上裂了一道口子", modules: 4 }
+  { date: "2026-12-10", weekday: "周四", theme: "手背上裂了一道口子", modules: 4 },
+  { date: "2026-12-11", weekday: "周五", theme: "棉手套摘下来，手还是热的", modules: 4 }
 ];
